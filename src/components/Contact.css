@@ -1,0 +1,20 @@
+.contact { padding: 6rem 2rem; background: var(--white); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+.contact-desc { font-size: 15px; color: var(--muted); line-height: 1.8; margin-bottom: 2rem; font-weight: 300; max-width: 420px; }
+.contact-links { display: flex; flex-direction: column; gap: 12px; }
+.contact-link-item { display: flex; align-items: center; gap: 14px; padding: 14px; border: 1px solid var(--border); border-radius: var(--radius); transition: all var(--transition); }
+.contact-link-item:hover { border-color: var(--text); background: var(--off-white); }
+.cli-icon { width: 36px; height: 36px; border-radius: var(--radius); background: var(--light); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; flex-shrink: 0; color: var(--text); }
+.cli-label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted2); margin-bottom: 2px; }
+.cli-value { font-size: 13px; font-weight: 500; color: var(--text); }
+.contact-card { background: var(--off-white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 2rem; }
+.cc-title { font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; margin-bottom: 1.4rem; }
+.cf-group { margin-bottom: 1rem; }
+.cf-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted2); margin-bottom: 6px; font-weight: 500; }
+.cf-input { width: 100%; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); font-family: var(--font-body); font-size: 14px; color: var(--text); padding: 10px 14px; outline: none; transition: border-color var(--transition); }
+.cf-input:focus { border-color: var(--text); }
+.cf-input::placeholder { color: var(--muted2); }
+.cf-textarea { resize: vertical; min-height: 110px; }
+.cf-submit { width: 100%; background: var(--text); color: var(--white); border: none; padding: 13px; border-radius: var(--radius); font-size: 14px; font-weight: 500; margin-top: 0.5rem; transition: all var(--transition); font-family: var(--font-body); }
+.cf-submit:hover { background: var(--green); }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 3rem; } }

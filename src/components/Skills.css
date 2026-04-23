@@ -1,0 +1,13 @@
+.skills { padding: 6rem 2rem; background: var(--off-white); }
+.skills-header { margin-bottom: 3rem; }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+.skill-group { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.4rem; }
+.sg-category { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted2); font-weight: 500; margin-bottom: 1rem; }
+.sg-items { display: flex; flex-wrap: wrap; gap: 6px; }
+.sg-tag { font-size: 13px; background: var(--off-white); color: var(--text); padding: 5px 12px; border-radius: 4px; font-weight: 400; border: 1px solid var(--border); transition: all var(--transition); }
+.sg-tag:hover { background: var(--text); color: var(--white); border-color: var(--text); }
+.sg-tag.learning { background: var(--green-light); color: var(--green); border-color: transparent; font-style: italic; }
+.skills-note { display: flex; align-items: center; gap: 1.5rem; }
+.sn-line { flex: 1; height: 1px; background: var(--border); }
+.skills-note p { font-size: 13px; color: var(--muted); white-space: nowrap; font-weight: 300; }
+@media (max-width: 600px) { .skills-note { flex-direction: column; gap: 0.5rem; } .sn-line { width: 100%; } .skills-note p { white-space: normal; text-align: center; } }
